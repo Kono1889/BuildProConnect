@@ -12,6 +12,7 @@ import errorHandler from './middleware/errorHandler.js';
 import startReminderJob from './jobs/reminderJob.js';
 
 // Route imports
+// test push
 import authRoutes from './routes/authRoutes.js';
 import userRoutes from './routes/userRoutes.js';
 import propertyRoutes from './routes/propertyRoutes.js';
